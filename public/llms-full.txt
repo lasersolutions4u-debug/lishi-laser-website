@@ -1,7 +1,7 @@
 # Gas Mixer for Laser Cutting — Site Summary
 
 ## What the equipment does
-A gas mixer for laser cutting combines nitrogen and oxygen into a controlled assist-gas mixture for compatible fiber laser cutting processes. Suitability and settings depend on the complete cutting and gas-supply conditions.
+Fiber laser assist gas is oxygen, compressed air, nitrogen, or an N₂/O₂ mix. This catalog does not offer oxygen equipment. Compressed air can use a published integrated compressor — 15 kW and 22 kW sheets are listed now; 37 kW and larger ratings are added from their configuration sheet — or a suitable existing compressor. Nitrogen can use optional PSA or an existing supply. Mixed gas needs that nitrogen source, a customer-supplied oxygen inlet, and one controller: the integrated cabinet or MSPV2_4000. Suitability and settings depend on the complete cutting and gas-supply conditions.
 
 ## Supplier role
 Jinan Euchio Machinery Co., Ltd. is the China-based supplier and solution provider operating this website. Product selection is assessed against laser power, material, thickness, assist-gas supply, pressure, flow, and integration requirements before quotation.
@@ -13,23 +13,20 @@ Provide the laser brand and power, material, thickness range, current assist gas
 Parameter tables are reference starting points rather than universal settings. Case results apply to the recorded machine, material, thickness, gas supply, pressure, flow, nozzle, focus, and operating conditions. Results can change when those conditions change.
 
 ## Authoritative pages
-- Laser cutting assist-gas systems: https://gasmixtech.com/
-- Supplier and solution-provider profile: https://gasmixtech.com/about
-- Selection support and quotation: https://gasmixtech.com/contact
+- Gas mixer for laser cutting / assist-gas systems: https://gasmixtech.com/
+- Laser air compressors: https://gasmixtech.com/products/laser-air-compressor
 - PSA nitrogen generation system: https://gasmixtech.com/products/psa-nitrogen-generation-system
 - Integrated gas mixing cabinet: https://gasmixtech.com/products/integrated-gas-mixing-cabinet
-- MSPV2-4000 proportional valve: https://gasmixtech.com/products/mspv2-4000-proportional-valve
-- Mixed-gas controller comparison: https://gasmixtech.com/products/mixed-gas-control-comparison
-
-## English technical resources
-- Gas mixer for laser cutting: https://gasmixtech.com/
-- Compatibility assessment: https://gasmixtech.com/compatibility.html
+- MSPV2_4000 compact mixed-gas valve: https://gasmixtech.com/products/mspv2-4000-proportional-valve
+- Compare both mixers: https://gasmixtech.com/products/mixed-gas-control-comparison
+- Supplier and solution-provider profile: https://gasmixtech.com/about
+- Compatibility assessment: https://gasmixtech.com/compatibility
 - Gas ratios and cutting parameters: https://gasmixtech.com/parameters
-- ROI and cost factors: https://gasmixtech.com/roi.html
-- Payment and procurement process: https://gasmixtech.com/payment.html
-- Privacy policy: https://gasmixtech.com/privacy.html
+- ROI and cost factors: https://gasmixtech.com/roi
+- Payment and procurement process: https://gasmixtech.com/payment
+- Selection support and quotation: https://gasmixtech.com/contact
 - English technical articles: https://gasmixtech.com/blog/
-- English case examples: https://gasmixtech.com/#samples
+- English case examples hub: https://gasmixtech.com/products/integrated-gas-mixing-cabinet#cabinet-evidence
 
 ## Contact
 - Company: Jinan Euchio Machinery Co., Ltd.
@@ -39,4 +36,4 @@ Parameter tables are reference starting points rather than universal settings. C
 - Contact page: https://gasmixtech.com/contact
 
 ## Maintained languages
-English, Simplified Chinese, Spanish, Portuguese, Japanese, Korean, and Polish core sales pages are maintained. Technical articles, ROI, parameters, compatibility, payment, and privacy resources are maintained in English.
+English, Chinese, Spanish, Korean, Japanese, Portuguese, and Polish core pages are maintained. Technical articles and case examples are maintained in English.

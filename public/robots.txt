@@ -1,7 +1,9 @@
 User-agent: *
 Allow: /
 Disallow: /_template.html
+Disallow: /product-templates/
 
+# Search / answer retrieval bots — allow citation and grounding.
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -11,7 +13,29 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Training-oriented crawlers — keep blocked unless policy changes.
 User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-CloudVertexBot
 Disallow: /
 
 Sitemap: https://gasmixtech.com/sitemap.xml

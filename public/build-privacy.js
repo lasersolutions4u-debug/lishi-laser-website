@@ -986,7 +986,6 @@ function buildPrivacyHtml(lang) {
   // For subdirectory pages, asset paths use / prefix (absolute from root)
   const cssPath = '/styles.min.css';
   const jsPath = '/script.min.js';
-  const faviconPath = '/favicon.svg';
   const logoPath = '/images/logo.png';
 
   return `<!DOCTYPE html>
@@ -999,7 +998,9 @@ function buildPrivacyHtml(lang) {
   <title>${t.title}</title>
   <link rel="canonical" href="${canonical}">
 ${hreflangs}
-  <link rel="icon" type="image/svg+xml" href="${faviconPath}">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="${cssPath}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

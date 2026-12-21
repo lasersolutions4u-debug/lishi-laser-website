@@ -3,18 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="{{attr:meta.description}}">
-  <meta name="keywords" content="{{attr:meta.keywords}}">
+  <meta name="description" content="{{meta.description}}">
+  <meta name="keywords" content="{{meta.keywords}}">
   <title>{{meta.title}}</title>
   <link rel="canonical" href="https://gasmixtech.com/">
-  <meta property="og:title" content="{{attr:meta.ogTitle}}">
-  <meta property="og:description" content="{{attr:meta.ogDescription}}">
+  <meta property="og:title" content="{{meta.ogTitle}}">
+  <meta property="og:description" content="{{meta.ogDescription}}">
   <meta property="og:image" content="https://gasmixtech.com/images/device-main.jpg">
   <meta property="og:url" content="https://gasmixtech.com/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-  <link rel="stylesheet" href="./styles.css?v=20260901-product-pages">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="./favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css?v=20261204-visual">
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-5SY7DT95CJ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5SY7DT95CJ');</script>
@@ -63,7 +65,7 @@
         "name": "Jinan Euchio Machinery Co., Ltd.",
         "url": "https://gasmixtech.com/",
         "logo": "https://gasmixtech.com/images/logo.png",
-        "description": {{json:organization.description}},
+        "description": "China-based supplier and solution provider for laser-cutting gas mixing equipment.",
         "contactPoint": {
           "@type": "ContactPoint",
           "telephone": "+86-186-1558-4520",
@@ -82,11 +84,29 @@
         "@type": "WebPage",
         "@id": "https://gasmixtech.com/#webpage",
         "url": "https://gasmixtech.com/",
-        "name": {{json:meta.title}},
-        "description": {{json:meta.description}},
+        "name": "{{meta.title}}",
+        "description": "{{meta.description}}",
         "isPartOf": {"@id": "https://gasmixtech.com/#website"},
         "publisher": {"@id": "https://gasmixtech.com/#organization"}
       }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://gasmixtech.com/#faq",
+    "mainEntity": [
+      {"@type": "Question", "name": "{{faq.q1}}", "acceptedAnswer": {"@type": "Answer", "text": "{{faq.a1}}"}},
+      {"@type": "Question", "name": "{{faq.q2}}", "acceptedAnswer": {"@type": "Answer", "text": "{{faq.a2}}"}},
+      {"@type": "Question", "name": "{{faq.q3}}", "acceptedAnswer": {"@type": "Answer", "text": "{{faq.a3}}"}},
+      {"@type": "Question", "name": "{{faq.q4}}", "acceptedAnswer": {"@type": "Answer", "text": "{{faq.a4}}"}},
+      {"@type": "Question", "name": "{{faq.q5}}", "acceptedAnswer": {"@type": "Answer", "text": "{{faq.a5}}"}},
+      {"@type": "Question", "name": "{{faq.q6}}", "acceptedAnswer": {"@type": "Answer", "text": "{{faq.a6}}"}},
+      {"@type": "Question", "name": "{{faq.q7}}", "acceptedAnswer": {"@type": "Answer", "text": "{{faq.a7}}"}},
+      {"@type": "Question", "name": "{{faq.q8}}", "acceptedAnswer": {"@type": "Answer", "text": "{{faq.a8}}"}},
+      {"@type": "Question", "name": "{{faq.q9}}", "acceptedAnswer": {"@type": "Answer", "text": "{{faq.a9}}"}}
     ]
   }
   </script>
@@ -102,19 +122,21 @@
         <img src="./images/logo.png" alt="Jinan Euchio Machinery Co., Ltd.">
         <div class="logo-text">
           <span class="logo-brand">GasMixTech</span>
-          <span class="logo-tagline">{{footer.headerTagline}}</span>
+          <span class="logo-tagline">Laser Cutting Assist-Gas Solutions</span>
         </div>
       </a>
-      <nav class="nav product-nav" id="nav" role="navigation" aria-label="{{attr:nav.mobileAria}}">
+      <nav class="nav product-nav" id="nav" role="navigation" aria-label="{{nav.mobileAria}}">
         <div class="product-nav-group">
           <button class="product-menu-button" id="productMenuButton" type="button" aria-expanded="false" aria-controls="productMenu">{{nav.home}} <span aria-hidden="true">⌄</span></button>
           <div class="product-menu" id="productMenu">
-            <div><a href="/products/psa-nitrogen-generation-system">{{principle.flow1Title}}</a><span class="product-menu-context">{{principle.flow2Title}}</span></div>
+            <div><a href="/products/laser-air-compressor">{{principle.airMenu}}</a><a href="/products/psa-nitrogen-generation-system">{{principle.flow1Title}}</a><span class="product-menu-context">{{principle.flow2Title}}</span></div>
             <div><a href="/products/integrated-gas-mixing-cabinet">{{principle.flow3Title}}</a><a href="/products/mspv2-4000-proportional-valve">{{principle.flow4Title}}</a><a href="/products/mixed-gas-control-comparison">{{nav.parameters}}</a></div>
           </div>
         </div>
         <a href="#products">{{nav.howItWorks}}</a>
-        <a href="#resources">{{nav.samples}}</a>
+        <a href="/parameters">{{nav.parametersPage}}</a>
+        <a href="/compatibility">{{nav.compatibility}}</a>
+        <a href="/roi">{{nav.roi}}</a>
         <a href="/blog/">{{nav.references}}</a>
         <a href="/about">{{nav.about}}</a>
         <a href="/contact" class="nav-cta">{{nav.contact}}</a>
@@ -135,7 +157,7 @@
           </div>
         </div>
       </nav>
-      <button class="mobile-toggle" id="mobileToggle" aria-label="{{attr:nav.mobileAria}}">☰</button>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="{{nav.mobileAria}}">☰</button>
     </div>
   </header>
 
@@ -145,7 +167,7 @@
       <div class="hero-grid">
         <div class="hero-content">
           <div class="hero-badge">
-            <span>{{hero.badgeHighlight}}</span>{{hero.badgeContext}}
+            {{hero.badge}}
           </div>
           <h1>
             {{hero.title}}
@@ -153,49 +175,21 @@
           <p class="hero-subtitle">
             {{hero.subtitle}}
           </p>
-          <div class="hero-stats portfolio-steps">
-            <div class="hero-stat">
-              <div class="hero-stat-value">{{hero.statSpeedValue}}</div>
-              <div class="hero-stat-label">{{hero.statSpeedLabel}}</div>
-            </div>
-            <div class="hero-stat">
-              <div class="hero-stat-value">{{hero.statBurrsValue}}</div>
-              <div class="hero-stat-label">{{hero.statBurrsLabel}}</div>
-            </div>
-            <div class="hero-stat">
-              <div class="hero-stat-value">{{hero.statGasValue}}</div>
-              <div class="hero-stat-label">{{hero.statGasLabel}}</div>
-            </div>
-          </div>
           <div class="hero-actions">
             <a href="/contact?product=assist-gas-system" class="btn btn-primary">{{hero.ctaQuote}}</a>
             <a href="/products/mixed-gas-control-comparison" class="btn btn-secondary">{{hero.ctaParams}}</a>
           </div>
         </div>
-        <div class="portfolio-system-visual" role="img" aria-label="{{attr:hero.imgAlt}}">
-          <div class="system-visual-capline"><span>01—03</span><span>N₂ / O₂</span></div>
-          <div class="system-route-node system-route-node--supply">
-            <div class="system-node-heading"><span>{{hero.statSpeedValue}}</span><strong>{{hero.statSpeedLabel}}</strong></div>
-            <div class="system-node-options">
-              <div><small>PSA</small><b>{{principle.flow1Title}}</b></div>
-              <i aria-hidden="true">/</i>
-              <div><small>N₂</small><b>{{principle.flow2Title}}</b></div>
-            </div>
-          </div>
-          <div class="system-route-connector" aria-hidden="true"><span></span></div>
-          <div class="system-route-node system-route-node--mode">
-            <div class="system-node-heading"><span>{{hero.statBurrsValue}}</span><strong>{{hero.statBurrsLabel}}</strong></div>
-            <div class="system-mode-options"><span>N₂</span><span>N₂ + O₂</span></div>
-          </div>
-          <div class="system-route-connector system-route-connector--conditional" aria-hidden="true"><span></span></div>
-          <div class="system-route-node system-route-node--control">
-            <div class="system-node-heading"><span>{{hero.statGasValue}}</span><strong>{{hero.statGasLabel}}</strong></div>
-            <div class="system-node-options">
-              <div><small>CAB</small><b>{{principle.flow3Title}}</b></div>
-              <i aria-hidden="true">/</i>
-              <div><small>MSPV2</small><b>{{principle.flow4Title}}</b></div>
-            </div>
-          </div>
+        <div class="portfolio-hero-media">
+          <picture>
+            <source srcset="./images/hero-laser-cutting.webp" type="image/webp">
+            <img src="./images/hero-laser-cutting.jpg" alt="{{hero.imgAlt}}" width="1600" height="1600" fetchpriority="high" decoding="async">
+          </picture>
+          <ol class="portfolio-hero-steps">
+            <li><span>{{hero.statSpeedValue}}</span>{{hero.statSpeedLabel}}</li>
+            <li><span>{{hero.statBurrsValue}}</span>{{hero.statBurrsLabel}}</li>
+            <li><span>{{hero.statGasValue}}</span>{{hero.statGasLabel}}</li>
+          </ol>
         </div>
       </div>
     </div>
@@ -210,21 +204,86 @@
         <p>{{principle.description}}</p>
       </div>
 
+      <div class="assist-process-grid fade-in">
+        <article class="assist-process-card assist-process-card--customer">
+          <span>O₂</span>
+          <h3>{{gas.o2Title}}</h3>
+          <p>{{gas.o2Desc}}</p>
+          <strong>{{gas.o2Scope}}</strong>
+        </article>
+        <article class="assist-process-card assist-process-card--ours">
+          <span>AIR</span>
+          <h3>{{gas.airTitle}}</h3>
+          <p>{{gas.airDesc}}</p>
+          <strong>{{gas.airScope}}</strong>
+        </article>
+        <article class="assist-process-card assist-process-card--ours">
+          <span>N₂</span>
+          <h3>{{gas.n2Title}}</h3>
+          <p>{{gas.n2Desc}}</p>
+          <strong>{{gas.n2Scope}}</strong>
+        </article>
+        <article class="assist-process-card assist-process-card--ours">
+          <span>N₂/O₂</span>
+          <h3>{{gas.mixTitle}}</h3>
+          <p>{{gas.mixDesc}}</p>
+          <strong>{{gas.mixScope}}</strong>
+        </article>
+      </div>
+
       <div class="assist-layers fade-in">
-        <article class="assist-layer assist-layer--supply">
-          <div class="assist-layer-heading"><span>01</span><div><h3>{{principle.specTitle}}</h3><p>{{principle.specDesc}}</p></div></div>
-          <div class="assist-choice-grid assist-choice-grid--supply">
-            <a class="assist-product-card" href="/products/psa-nitrogen-generation-system"><span class="assist-card-code">PSA</span><h4>{{principle.flow1Title}}</h4><p>{{principle.flow1Desc}}</p></a>
+        <article class="assist-layer assist-layer--air">
+          <div class="assist-layer-heading"><span>01</span><div><h3>{{principle.airTitle}}</h3><p>{{principle.airDesc}}</p></div></div>
+          <div class="assist-choice-grid">
+            <a class="assist-product-card" href="/products/laser-air-compressor#15kw">
+              <div class="assist-card-media"><img src="./images/products/laser-air-compressor/integrated-package.jpg?v=20261208c" alt="" loading="lazy" decoding="async" width="748" height="608"></div>
+              <span class="assist-card-code">{{principle.flowAirMark}}</span>
+              <h4>{{principle.flowAirTitle}}</h4>
+              <p>{{principle.flowAirDesc}}</p>
+            </a>
             <div class="assist-choice-divider" aria-hidden="true">/</div>
-            <div class="assist-product-card assist-product-card--existing"><span class="assist-card-code">N₂</span><h4>{{principle.flow2Title}}</h4><p>{{principle.flow2Desc}}</p></div>
+            <a class="assist-product-card" href="/products/laser-air-compressor#22kw">
+              <div class="assist-card-media"><img src="./images/products/laser-air-compressor/integrated-package.jpg?v=20261208c" alt="" loading="lazy" decoding="async" width="748" height="608"></div>
+              <span class="assist-card-code">{{principle.flowAirKeepMark}}</span>
+              <h4>{{principle.flowAirKeepTitle}}</h4>
+              <p>{{principle.flowAirKeepDesc}}</p>
+            </a>
+          </div>
+        </article>
+        <article class="assist-layer assist-layer--supply">
+          <div class="assist-layer-heading"><span>02</span><div><h3>{{principle.specTitle}}</h3><p>{{principle.specDesc}}</p></div></div>
+          <div class="assist-choice-grid assist-choice-grid--supply">
+            <a class="assist-product-card" href="/products/psa-nitrogen-generation-system">
+              <div class="assist-card-media"><img src="./images/psa-plant-gray.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1200"></div>
+              <span class="assist-card-code">PSA</span>
+              <h4>{{principle.flow1Title}}</h4>
+              <p>{{principle.flow1Desc}}</p>
+            </a>
+            <div class="assist-choice-divider" aria-hidden="true">/</div>
+            <div class="assist-product-card assist-product-card--existing">
+              <div class="assist-card-media"><img src="./images/n2-plant-wide.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1200"></div>
+              <span class="assist-card-code">N₂</span>
+              <h4>{{principle.flow2Title}}</h4>
+              <p>{{principle.flow2Desc}}</p>
+            </div>
           </div>
         </article>
         <article class="assist-layer assist-layer--control">
-          <div class="assist-layer-heading"><span>02</span><div><h3>{{principle.dimsTitle}}</h3><p>{{principle.dimsDesc}}</p></div></div>
+          <div class="assist-layer-heading"><span>03</span><div><h3>{{principle.dimsTitle}}</h3><p>{{principle.dimsDesc}}</p></div></div>
           <div class="assist-choice-grid">
-            <a class="assist-product-card" href="/products/integrated-gas-mixing-cabinet"><span class="assist-card-code">CAB</span><h4>{{principle.flow3Title}}</h4><p>{{principle.flow3Desc}}</p></a>
+            <a class="assist-product-card" href="/products/integrated-gas-mixing-cabinet">
+              <div class="assist-card-media"><img src="./images/cabinet-close.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1200"></div>
+              <span class="assist-card-code">CAB</span>
+              <h4>{{principle.flow3Title}}</h4>
+              <p>{{principle.flow3Desc}}</p>
+            </a>
             <div class="assist-choice-divider" aria-hidden="true">/</div>
-            <a class="assist-product-card" href="/products/mspv2-4000-proportional-valve"><span class="assist-card-code">MSPV2</span><h4>{{principle.flow4Title}}</h4><p>{{principle.flow4Desc}}</p></a>
+            <a class="assist-product-card" href="/products/mspv2-4000-proportional-valve">
+              <div class="assist-card-media assist-card-media--contain"><img src="./images/products/mspv2-4000/mspv2-4000-angle-02.png" alt="" loading="lazy" decoding="async" width="640" height="360"></div>
+              <span class="assist-card-code">MSPV2</span>
+              <h4>{{principle.flow4Title}}</h4>
+              <p>{{principle.flow4Desc}}</p>
+            </a>
           </div>
         </article>
         <div class="assist-selection-bar">
@@ -236,9 +295,36 @@
     </div>
   </section>
 
-  <!-- Engineering resources -->
+  <!-- Field evidence / samples -->
   <span id="applications" class="anchor-target" aria-hidden="true"></span>
-  <span id="samples" class="anchor-target" aria-hidden="true"></span>
+  <section class="section home-field-gallery" id="samples">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">{{fieldEvidence.label}}</span>
+        <h2>{{fieldEvidence.title}}</h2>
+        <p>{{fieldEvidence.description}}</p>
+      </div>
+      <div class="home-field-grid fade-in">
+        <figure class="home-field-card">
+          <img src="./images/scene-hsg-wide.jpg" alt="{{fieldEvidence.cap20}}" loading="lazy" decoding="async" width="1600" height="1200">
+          <figcaption>{{fieldEvidence.cap20}}</figcaption>
+        </figure>
+        <figure class="home-field-card">
+          <img src="./images/scene-bed-full.jpg" alt="{{fieldEvidence.cap40}}" loading="lazy" decoding="async" width="1600" height="1200">
+          <figcaption>{{fieldEvidence.cap40}}</figcaption>
+        </figure>
+        <figure class="home-field-card">
+          <img src="./images/scene-bay-wide.jpg" alt="{{fieldEvidence.cap60}}" loading="lazy" decoding="async" width="1600" height="1200">
+          <figcaption>{{fieldEvidence.cap60}}</figcaption>
+        </figure>
+      </div>
+      <div class="home-field-cta fade-in">
+        <a class="btn btn-secondary" href="/products/integrated-gas-mixing-cabinet#cabinet-evidence">{{fieldEvidence.cta}}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Engineering resources -->
   <section class="section home-resource-hub" id="resources">
     <div class="container">
       <div class="section-header fade-in">
@@ -248,18 +334,21 @@
       </div>
       <div class="home-resource-grid">
         <a class="home-resource-card fade-in" href="/roi">
+          <div class="home-resource-media"><img src="./images/scene-line-full.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1200"></div>
           <span class="home-resource-index">01 / {{roi.label}}</span>
           <h3>{{roi.title}}</h3>
           <p>{{roi.description}}</p>
           <span class="home-resource-arrow" aria-hidden="true">↗</span>
         </a>
         <a class="home-resource-card fade-in" href="/parameters">
+          <div class="home-resource-media"><img src="./images/scene-cutting-wide.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1200"></div>
           <span class="home-resource-index">02 / {{params.label}}</span>
           <h3>{{params.title}}</h3>
           <p>{{params.description}}</p>
           <span class="home-resource-arrow" aria-hidden="true">↗</span>
         </a>
         <a class="home-resource-card fade-in" href="/products/integrated-gas-mixing-cabinet#cabinet-evidence">
+          <div class="home-resource-media"><img src="./images/scene-cut-parts.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1200"></div>
           <span class="home-resource-index">03 / {{samples.label}}</span>
           <h3>{{samples.title}}</h3>
           <p>{{samples.description}}</p>
@@ -274,7 +363,7 @@
     <div class="container">
       <div class="section-header fade-in">
         <span class="section-label">{{globalPresence.label}}</span>
-        <h2>{{globalPresence.titleLead}}<br><span class="gp-accent">{{globalPresence.titleAccent}}</span></h2>
+        <h2>{{globalPresence.title}}</h2>
         <p>{{globalPresence.description}}</p>
       </div>
 
@@ -317,19 +406,19 @@
 
       <div class="presence-stats fade-in">
         <div class="presence-stat">
-          <div class="stat-num static-num">{{globalPresence.valueProject}}</div>
+          <div class="stat-num static-num">Project</div>
           <div class="stat-label">{{globalPresence.statCountries}}</div>
         </div>
         <div class="presence-stat featured">
-          <div class="stat-num static-num">{{globalPresence.valueExport}}</div>
+          <div class="stat-num static-num">Export</div>
           <div class="stat-label">{{globalPresence.statContinents}}</div>
         </div>
         <div class="presence-stat">
-          <div class="stat-num static-num">{{globalPresence.valueReview}}</div>
+          <div class="stat-num static-num">Review</div>
           <div class="stat-label">{{globalPresence.statPower}}</div>
         </div>
         <div class="presence-stat">
-          <div class="stat-num static-num">{{globalPresence.valueRemote}}</div>
+          <div class="stat-num static-num">Remote</div>
           <div class="stat-label">{{globalPresence.statProduction}}</div>
         </div>
       </div>
@@ -339,6 +428,12 @@
         <span class="continent-badge"><span class="cb-dot"></span>{{globalPresence.badgeEurope}}</span>
         <span class="continent-badge"><span class="cb-dot"></span>{{globalPresence.badgeAmericas}}</span>
         <span class="continent-badge"><span class="cb-dot"></span>{{globalPresence.badgeOceania}}</span>
+      </div>
+
+      <div class="presence-photo-strip fade-in" aria-hidden="true">
+        <img src="./images/scene-plate-yard.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1200">
+        <img src="./images/scene-bed-crew.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1200">
+        <img src="./images/scene-long-stock.jpg" alt="" loading="lazy" decoding="async" width="1600" height="1200">
       </div>
 
       <div class="presence-cta fade-in">
@@ -396,6 +491,10 @@
           <summary class="faq-question">{{faq.q8}}</summary>
           <div class="faq-answer"><p>{{faq.a8}}</p></div>
         </details>
+        <details class="faq-item fade-in">
+          <summary class="faq-question">{{faq.q9}}</summary>
+          <div class="faq-answer"><p>{{faq.a9}}</p></div>
+        </details>
       </div>
     </div>
   </section>
@@ -428,18 +527,20 @@
               <span class="logo-tagline">{{footer.tagline}}</span>
             </div>
           </a>
-          <p class="footer-brand-intro">{{footer.intro}}</p>
+          <p class="footer-brand-intro">{{footer.brandIntro}}</p>
         </div>
         <div>
           <h4>{{footer.productTitle}}</h4>
           <ul class="footer-links">
-            <li><a href="#principle">{{footer.linkHowItWorks}}</a></li>
-            <li><a href="#advantages">{{footer.linkAdvantages}}</a></li>
-            <li><a href="#parameters">{{footer.linkParameters}}</a></li>
-            <li><a href="#samples">{{footer.linkSamples}}</a></li>
+            <li><a href="#products">{{footer.linkHowItWorks}}</a></li>
+            <li><a href="/parameters">{{footer.linkParameters}}</a></li>
+            <li><a href="/compatibility">{{footer.linkCompatibility}}</a></li>
+            <li><a href="/roi">{{footer.linkRoi}}</a></li>
+            <li><a href="/payment">{{footer.linkPayment}}</a></li>
             <li><a href="#faq">{{footer.linkFaq}}</a></li>
             <li><a href="/blog/">Blog</a></li>
             <li><a href="/about">{{footer.linkAbout}}</a></li>
+            <li><a href="/privacy.html">{{footer.linkPrivacy}}</a></li>
           </ul>
         </div>
         <div>
@@ -450,11 +551,10 @@
             <li><a href="https://wa.me/525572080065" target="_blank">{{footer.whatsappMexico}}</a></li>
             <li><a href="https://wa.me/66961135966" target="_blank">{{footer.whatsappThailand}}</a></li>
           </ul>
-          <h4 class="footer-subtitle">{{footer.relatedLinks}}</h4>
+          <h4 class="footer-subtitle">Related Links</h4>
           <ul class="footer-links">
-            <li><a href="https://www.euchio.com" target="_blank" rel="noopener">{{footer.euchioMachines}}</a></li>
-            <li><a href="https://www.sagemro.com" target="_blank" rel="noopener">{{footer.sagemroPartsService}}</a></li>
-            <li><a href="https://www.dhgate.com/store/22325464" target="_blank" rel="noopener">{{footer.dhgateStore}}</a></li>
+            <li><a href="https://www.euchio.com" target="_blank" rel="noopener">EUCHIO — Complete Machines</a></li>
+            <li><a href="https://www.dhgate.com/store/22325464" target="_blank" rel="noopener">DHgate Store</a></li>
           </ul>
         </div>
       </div>
@@ -467,7 +567,7 @@
 
   <script src="/script.min.js"></script>
 
-<a href="https://wa.me/525572080065" class="whatsapp-float" target="_blank" aria-label="{{attr:accessibility.whatsappChat}}">
+<a href="https://wa.me/525572080065" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
     <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
   <!-- Facebook Lead Event Tracking -->
