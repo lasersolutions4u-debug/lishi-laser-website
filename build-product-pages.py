@@ -390,7 +390,7 @@ SHELL = """<!DOCTYPE html>
         <div class="footer-links"><h4>{{shared.footer_products}}</h4><ul><li><a href="{{route.psa}}">{{shared.nav_psa}}</a></li><li><a href="{{route.cabinet}}">{{shared.nav_cabinet}}</a></li><li><a href="{{route.valve}}">{{shared.nav_valve}}</a></li><li><a href="{{route.comparison}}">{{shared.nav_compare}}</a></li></ul></div>
         <div class="footer-links"><h4>{{shared.footer_contact}}</h4><ul><li><a href="mailto:sales@gasmixtech.com">sales@gasmixtech.com</a></li><li><a href="{{route.contact}}">{{shared.nav_request}}</a></li><li><a href="/privacy.html">{{shared.footer_privacy}}</a></li></ul></div>
       </div>
-      <div class="footer-bottom"><p>© 2026 Jinan Euchio Machinery Co., Ltd.</p></div>
+      <div class="footer-bottom"><p>© 2026 <a href="https://www.euchio.com/">Jinan Euchio Machinery Co., Ltd.</a></p></div>
     </div>
   </footer>
   <script src="/script.min.js?v=20260901-1"></script>
