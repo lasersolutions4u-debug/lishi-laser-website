@@ -1363,6 +1363,18 @@ video.hero-image::-webkit-media-controls { display: none !important; }
   color: rgba(255,255,255,0.25);
 }
 
+.footer-bottom a,
+.error-footer a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-bottom a:hover,
+.error-footer a:hover {
+  color: rgba(255,255,255,0.7);
+}
+
 /* ============================================
    RESPONSIVE
    ============================================ */
