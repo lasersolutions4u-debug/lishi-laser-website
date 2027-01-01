@@ -348,6 +348,9 @@ SHELL = """<!DOCTYPE html>
   <script type="application/ld+json">
 {{schema.graph}}
   </script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5SY7DT95CJ"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5SY7DT95CJ');</script>
 </head>
 <body class="product-page">
   <a href="#main" class="skip-link">{{shared.skip_to_content}}</a>
